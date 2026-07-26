@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign Up — Smile Arch Dental</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="section">
+    <div class="container">
+      <form class="form-card" id="registerForm" novalidate>
+        <h1 style="font-size:26px;" data-i18n="auth.register.title">Create your account</h1>
+        <p style="color:var(--muted); margin-bottom:22px;" data-i18n="auth.register.subtitle">Book appointments and keep track of your dental history.</p>
+        <div class="error-banner" id="errorBanner"></div>
+        <div class="field">
+          <label for="name" data-i18n="auth.name">Full name</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="field">
+          <label for="email" data-i18n="auth.email">Email address</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="field">
+          <label for="phone" data-i18n="auth.phone">Phone number</label>
+          <input type="tel" id="phone">
+        </div>
+        <div class="field">
+          <label for="password" data-i18n="auth.password">Password</label>
+          <input type="password" id="password" required minlength="6">
+        </div>
+        <button type="submit" class="btn btn-primary btn-block" id="submitBtn" data-i18n="auth.register.button">Sign Up</button>
+        <p class="form-note">
+          <span data-i18n="auth.register.hasaccount">Already have an account?</span>
+          <a href="/login.html" data-i18n="nav.login">Log In</a>
+        </p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="/js/i18n.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/auth.js"></script>
+<script>window.i18n.init();</script>
+</body>
+</html>

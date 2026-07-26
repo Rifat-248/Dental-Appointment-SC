@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doctor Panel — Smile Arch Dental</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="section section-tight">
+    <div class="container">
+      <div class="section-head">
+        <h1 style="margin-bottom:0;" data-i18n="admin.title">Doctor Panel</h1>
+        <p id="adminWelcome" style="margin-top:6px;"></p>
+      </div>
+
+      <div class="dash-shell">
+        <nav class="dash-side">
+          <div class="dash-tab active" data-tab="appointments" data-i18n="admin.tab.appointments">Appointments</div>
+          <div class="dash-tab" data-tab="patients" data-i18n="admin.tab.patients">Patients</div>
+          <div class="dash-tab" data-tab="services" data-i18n="admin.tab.services">Manage Services</div>
+          <div class="dash-tab" data-tab="doctors" data-i18n="admin.tab.doctors">Doctors</div>
+          <div class="dash-tab" data-tab="gallery" data-i18n="admin.tab.gallery">Gallery</div>
+          <div class="dash-tab" data-tab="reviews" data-i18n="admin.tab.reviews">Reviews</div>
+          <div class="dash-tab" data-tab="profile" data-i18n="admin.tab.profile">My Profile</div>
+        </nav>
+
+        <div>
+          <div class="dash-panel active" id="panel-appointments">
+            <div style="display:flex; gap:8px; margin-bottom:16px; flex-wrap:wrap; align-items:center;" id="statusFilters"></div>
+            <div id="apptList"></div>
+          </div>
+
+          <div class="dash-panel" id="panel-patients">
+            <div class="table-wrap">
+              <table class="data-table" id="patientTable">
+                <thead><tr><th data-i18n="auth.name">Name</th><th data-i18n="auth.email">Email</th><th data-i18n="auth.phone">Phone</th><th></th></tr></thead>
+                <tbody id="patientTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="dash-panel" id="panel-services">
+            <div style="margin-bottom:16px;">
+              <button class="btn btn-primary" id="addServiceBtn" data-i18n="admin.services.add">Add New Service</button>
+            </div>
+            <div id="serviceAdminGrid" class="grid-2"></div>
+          </div>
+
+          <div class="dash-panel" id="panel-doctors">
+            <div style="margin-bottom:16px;">
+              <button class="btn btn-primary" id="addDoctorBtn" data-i18n="admin.doctors.add">Add a Doctor</button>
+            </div>
+            <div id="doctorAdminGrid" class="grid-2"></div>
+          </div>
+
+          <div class="dash-panel" id="panel-gallery">
+            <div style="margin-bottom:16px;">
+              <button class="btn btn-primary" id="addGalleryBtn" data-i18n="admin.gallery.add">Add a Photo</button>
+            </div>
+            <div id="galleryAdminGrid" class="grid-3"></div>
+          </div>
+
+          <div class="dash-panel" id="panel-reviews">
+            <div id="reviewAdminList"></div>
+          </div>
+
+          <div class="dash-panel" id="panel-profile">
+            <form class="form-card" id="profileForm" style="margin:0; max-width:560px;"></form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<div class="modal-overlay" id="patientModal">
+  <div class="modal-box" id="patientModalBody"></div>
+</div>
+<div class="modal-overlay" id="serviceModal">
+  <div class="modal-box" id="serviceModalBody"></div>
+</div>
+<div class="modal-overlay" id="doctorModal">
+  <div class="modal-box" id="doctorModalBody"></div>
+</div>
+<div class="modal-overlay" id="galleryModal">
+  <div class="modal-box" id="galleryModalBody"></div>
+</div>
+
+<script src="/js/i18n.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/main.js"></script>
+<script src="/js/admin.js"></script>
+<script>window.i18n.init();</script>
+</body>
+</html>

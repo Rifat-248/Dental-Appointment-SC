@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Dashboard — Smile Arch Dental</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="section section-tight">
+    <div class="container">
+      <div class="section-head" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:14px;">
+        <div>
+          <h1 style="margin-bottom:0;" data-i18n="dash.title">My Dashboard</h1>
+          <p id="welcomeLine" style="margin-top:6px;"></p>
+        </div>
+        <a href="/book.html" class="btn btn-primary" data-i18n="dash.book.new">Book New Appointment</a>
+      </div>
+
+      <div class="dash-shell">
+        <nav class="dash-side">
+          <div class="dash-tab active" data-tab="upcoming" data-i18n="dash.tab.upcoming">Upcoming</div>
+          <div class="dash-tab" data-tab="history" data-i18n="dash.tab.history">History</div>
+          <div class="dash-tab" data-tab="records" data-i18n="dash.tab.records">Medical History</div>
+          <div class="dash-tab" data-tab="profile" data-i18n="dash.tab.profile">Profile</div>
+        </nav>
+
+        <div>
+          <div class="dash-panel active" id="panel-upcoming"></div>
+          <div class="dash-panel" id="panel-history"></div>
+          <div class="dash-panel" id="panel-records"></div>
+          <div class="dash-panel" id="panel-profile"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer" class="site-footer"></footer>
+
+<script src="/js/i18n.js"></script>
+<script src="/js/api.js"></script>
+<script src="/js/layout.js"></script>
+<script src="/js/dashboard.js"></script>
+<script>window.i18n.init();</script>
+</body>
+</html>
